@@ -16,7 +16,7 @@ Welcome to the laravel-dingo wiki!
 
 blog地址：[turtleliangzi.github.io](http://turtleliangzi.github.io)
 
-csdn地址：[blog.csdn.cn/turtleo](http://blog.csdn.cn/turtleo)
+csdn地址：[blog.csdn.net/turtleo](http://blog.csdn.net/turtleo)
 
 个人网站地址： [turtletl.com](http://www.turtletl.com)
 
