@@ -14,9 +14,9 @@ Welcome to the laravel-dingo wiki!
 
 联系方式：1639672490@qq.com
 
-blog地址：[turtleliangzi.github.io](turtleliangzi.github.io)
+blog地址：[turtleliangzi.github.io](http://turtleliangzi.github.io)
 
-csdn地址：[blog.csdn.cn/turtleo](blog.csdn.cn/turtleo)
+csdn地址：[blog.csdn.cn/turtleo](http://blog.csdn.cn/turtleo)
 
 个人网站地址： [turtletl.com](http://www.turtletl.com)
 
